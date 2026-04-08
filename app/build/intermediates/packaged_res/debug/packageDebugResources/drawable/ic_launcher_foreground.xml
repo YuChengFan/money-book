@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 記事本本體 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,26 Q30,22 34,22 L74,22 Q78,22 78,26 L78,82 Q78,86 74,86 L34,86 Q30,86 30,82 Z" />
+
+    <!-- 記事本左側裝訂線（深色條） -->
+    <path
+        android:fillColor="#6650A4"
+        android:pathData="M30,22 L40,22 L40,86 L30,86 Z" />
+
+    <!-- 裝訂圓圈（3個） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,54 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,73 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+
+    <!-- 文字橫線 -->
+    <path
+        android:fillColor="#CCBBEE"
+        android:pathData="M46,38 L72,38 Q73,38 73,39.5 L73,41 Q73,42 72,42 L46,42 Q45,42 45,41 L45,39.5 Q45,38 46,38 Z" />
+    <path
+        android:fillColor="#CCBBEE"
+        android:pathData="M46,50 L72,50 Q73,50 73,51.5 L73,53 Q73,54 72,54 L46,54 Q45,54 45,53 L45,51.5 Q45,50 46,50 Z" />
+    <path
+        android:fillColor="#CCBBEE"
+        android:pathData="M46,62 L64,62 Q65,62 65,63.5 L65,65 Q65,66 64,66 L46,66 Q45,66 45,65 L45,63.5 Q45,62 46,62 Z" />
+</vector>

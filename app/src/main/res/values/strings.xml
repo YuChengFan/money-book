@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MoneyBook</string>
+    <string name="history">History</string>
+    <string name="nav_add_expense">Add Expense</string>
+    <string name="nav_back">Back</string>
+    <string name="this_month_expense">This Month\'s Expenses</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="empty_expense_hint">No expenses yet\nTap + to add one</string>
+    <string name="delete_expense_title">Delete Expense</string>
+    <string name="delete_expense_message">Are you sure you want to delete this expense?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="label_amount">Amount</string>
+    <string name="amount_error">Please enter a valid amount</string>
+    <string name="label_category">Category</string>
+    <string name="label_note">Note (optional)</string>
+    <string name="save">Save</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="monthly_total">Monthly Total</string>
+    <string name="empty_history_hint">No expenses this month</string>
+    <string name="month_format">MMMM yyyy</string>
+    <!-- Categories -->
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_medical">Medical</string>
+    <string name="category_others">Others</string>
+</resources>

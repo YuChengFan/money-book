@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">記帳本</string>
+    <string name="history">歷史紀錄</string>
+    <string name="nav_add_expense">新增支出</string>
+    <string name="nav_back">返回</string>
+    <string name="this_month_expense">本月支出</string>
+    <string name="recent_expenses">最近支出</string>
+    <string name="empty_expense_hint">還沒有支出記錄\n點擊右下角 + 新增</string>
+    <string name="delete_expense_title">刪除支出</string>
+    <string name="delete_expense_message">確定要刪除這筆支出嗎？</string>
+    <string name="delete">刪除</string>
+    <string name="cancel">取消</string>
+    <string name="label_amount">金額</string>
+    <string name="amount_error">請輸入有效金額</string>
+    <string name="label_category">類別</string>
+    <string name="label_note">備註（選填）</string>
+    <string name="save">儲存</string>
+    <string name="previous_month">上個月</string>
+    <string name="next_month">下個月</string>
+    <string name="monthly_total">本月合計</string>
+    <string name="empty_history_hint">這個月沒有支出記錄</string>
+    <string name="month_format">yyyy年M月</string>
+    <!-- 類別 -->
+    <string name="category_food">餐飲</string>
+    <string name="category_transport">交通</string>
+    <string name="category_entertainment">娛樂</string>
+    <string name="category_shopping">購物</string>
+    <string name="category_medical">醫療</string>
+    <string name="category_others">其他</string>
+</resources>
